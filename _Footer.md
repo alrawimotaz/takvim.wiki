@@ -1,2 +1,2 @@
-# Authers
+# Authors
  Motaz, Civan, Ömer, Hüseyin
