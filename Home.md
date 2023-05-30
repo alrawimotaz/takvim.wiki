@@ -84,7 +84,8 @@ Projenin geliştirilmesine katkıda bulunmak isterseniz, aşağıdaki adımları
     4.Yapmak istediğiniz değişiklikleri yapın ve test edin.
     5.Değişikliklerinizi göndermek için bir "pull request" açın.
     6.İncelemeye gönderildikten sonra, projeye katkınız değerlendirilecektir.
-    Lisans
+
+    ## Lisans
     Bu projenin lisans bilgilerini LICENSE dosyasında bulabilirsiniz
 
 
