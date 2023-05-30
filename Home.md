@@ -9,7 +9,7 @@ Bu proje, kullanıcıların etkinlikleri planlamalarına ve takip etmelerine yar
 - [Kurulum](#kurulum)
 - [Kullanım](#kullanım)
 - [Katkıda Bulunma](#katkıda-bulunma)
-- [Lisans](#lisans)
+
 
 ## Proje Amaçları
 
@@ -85,7 +85,6 @@ Projenin geliştirilmesine katkıda bulunmak isterseniz, aşağıdaki adımları
     5.Değişikliklerinizi göndermek için bir "pull request" açın.
     6.İncelemeye gönderildikten sonra, projeye katkınız değerlendirilecektir.
 
-    ## Lisans
-    Bu projenin lisans bilgilerini LICENSE dosyasında bulabilirsiniz
+
 
 
