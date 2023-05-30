@@ -63,7 +63,7 @@ Bu takvim projesi aşağıdaki özellikleri içermeyi hedeflemektedir:
       Tarayıcınızda projenin URL'sini açın ve takvim uygulamasını kullanmaya başlayın.
       
 ## Kullanım
-
+  Bu projeyi denemek için [xtakvim.epizy.com](https://xtakvim.epizy.com/) linkinden ulaşabilirsiniz.
   Takvim uygulamasını başarıyla kurduktan sonra aşağıdaki adımları izleyerek kullanabilirsiniz:
 
   1.Kullanıcı hesabı oluşturma: İlk kez kullanırken bir kullanıcı hesabı oluşturmanız gerekmektedir.
