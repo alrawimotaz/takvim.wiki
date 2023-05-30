@@ -36,11 +36,11 @@ Bu takvim projesi aşağıdaki özellikleri içermeyi hedeflemektedir:
       1. Projeyi GitHub üzerinden klonlayın veya indirin:
 
          bash
-         git clone https://github.com/kullanici/takvim-projesi.git
+         git clone https://github.com/alrawimotaz/takvim.git
       2.Proje dizinine gidin:
 
       bash
-      cd takvim-projesi
+      cd takvim
 
       3.Gerekli bağımlılıkları yüklemek için Composer'ı çalıştırın:
 
@@ -63,7 +63,7 @@ Bu takvim projesi aşağıdaki özellikleri içermeyi hedeflemektedir:
       Tarayıcınızda projenin URL'sini açın ve takvim uygulamasını kullanmaya başlayın.
       
 ## Kullanım
-  Bu projeyi denemek için [xtakvim.epizy.com](https://xtakvim.epizy.com/) linkinden ulaşabilirsiniz.
+  Bu projeyi denemek için [xtakvim.epizy.com](https://xtakvim.epizy.com/) den ulaşabilirsiniz.
   Takvim uygulamasını başarıyla kurduktan sonra aşağıdaki adımları izleyerek kullanabilirsiniz:
 
   1.Kullanıcı hesabı oluşturma: İlk kez kullanırken bir kullanıcı hesabı oluşturmanız gerekmektedir.
@@ -71,7 +71,7 @@ Bu takvim projesi aşağıdaki özellikleri içermeyi hedeflemektedir:
   3.Takvim görünümü: Takvim görünümünde etkinlikleri görsel olarak görüntüleyebilirsiniz.
   4.Etkinlik ekleme: Takvim üzerinde belirli bir tarihe tıklayarak yeni bir etkinlik ekleyebilirsiniz.
   5.Etkinlik düzenleme: Varolan bir etkinliği düzenlemek veya silmek için etkinliğe tıklayın ve gerekli değişiklikleri yapın.
-  6.Hatırlatıcılar: Etkinliklere hatırlatıcı eklemek için ilgili alanı kullanın ve bildirimleri ayarlayın.
+  6.Hatırlatıcılar: Etkinliklere hatırlatıcı eklemek için ilgili alanı kullanın.
   7.Etkinlikleri filtreleme: Takvimdeki etkinlikleri tarih veya saat bazında filtrelemek için uygun seçenekleri kullanın.
 
 ## Katkıda Bulunma
